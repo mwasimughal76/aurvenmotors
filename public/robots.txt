@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://aurvenmotors.mwasimughal76.workers.dev/sitemap.xml
