@@ -4,7 +4,9 @@ A fictional 1,650 hp hypercar, presented as a cinematic scroll experience:
 Minar-e-Pakistan at night, the door opening, a live 3D garage with a 360° spin,
 launch control and telemetry.
 
-Static site served by a Cloudflare Worker (static assets only, no server code).
+**Live:** https://aurvenmotors.mwasimughal76.workers.dev
+
+Static site served by the Cloudflare Worker `aurvenmotors` (a two-line entry that hands every request to the static assets).
 
 ## Structure
 
